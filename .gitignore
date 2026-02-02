@@ -1,0 +1,19 @@
+# Data directories
+data/
+
+# Docker volumes
+*.tar.gz
+
+# Logs
+*.log
+kafka-logs.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
